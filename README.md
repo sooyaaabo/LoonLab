@@ -236,7 +236,7 @@
 </div>
 
 - **购买方式**<br>
-点击 [AshNet官网](https://join.invgo.co/#/register?code=igbGTl5n) 购买，新用户 85 折优惠码`Ash`<br>
+点击 [AshNet官网](https://my.linenpass.com/#/register?code=igbGTl5n) 购买，新用户 85 折优惠码`Ash`<br>
 
 - **联系方式**<br>
 官方频道：[@Ash_NOC](https://t.me/Ash_NOC)<br>
